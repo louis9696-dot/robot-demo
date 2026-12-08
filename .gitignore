@@ -1,0 +1,17 @@
+# Telegram sessions & databases
+*.session
+*.session-journal
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & backups
+*.log
+*.bak*
+__pycache__/
+*.pyc
+.DS_Store
+
+# Real environment secrets
+.env
+**/.env

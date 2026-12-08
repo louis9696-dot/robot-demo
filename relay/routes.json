@@ -1,0 +1,197 @@
+{
+  "wait_seconds": 1.5,
+  "wait_reply_text": "稍等",
+  "routes": [
+    {
+      "keywords": [
+        "DemoVendorA",
+        "v_demo_01"
+      ],
+      "vendor_group": "Demo_Vendor_01_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_02",
+        "v_demo_02",
+        "v_demo_02游艺"
+      ],
+      "vendor_group": "Demo_Vendor_02_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_03"
+      ],
+      "vendor_group": "Demo_Vendor_03_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_04"
+      ],
+      "vendor_group": "Demo_Vendor_04_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "VendorB",
+        "d05",
+        "lc"
+      ],
+      "vendor_group": "Demo_Vendor_05_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_06"
+      ],
+      "vendor_group": "Demo_Vendor_06_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_08"
+      ],
+      "vendor_group": "(DEMO05)VendorG-DemoVendor-E",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "VendorC",
+        "d07"
+      ],
+      "vendor_group": "Demo_Vendor_07_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_08"
+      ],
+      "vendor_group": "Demo_Vendor_08_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_11"
+      ],
+      "vendor_group": "Demo_Tech_Group_A",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_20"
+      ],
+      "vendor_group": "Demo_Tech_Group_A",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_19"
+      ],
+      "vendor_group": "Demo_Tech_Group_A",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false,
+      "vendor_chat_id": -1000000000001
+    },
+    {
+      "keywords": [
+        "VendorE"
+      ],
+      "vendor_group": "DemoVendor - Vendor_17_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "VendorF"
+      ],
+      "vendor_group": "DemoVendor - Vendor_18_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "d09"
+      ],
+      "vendor_group": "Demo_Vendor_09_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "d10"
+      ],
+      "vendor_group": "Demo_Vendor_10_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_12"
+      ],
+      "vendor_group": "Demo_Vendor_12_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_13"
+      ],
+      "vendor_group": "Demo_Vendor_13_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_14"
+      ],
+      "vendor_group": "Demo_Vendor_14_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    },
+    {
+      "keywords": [
+        "v_demo_15"
+      ],
+      "vendor_group": "v_demo_15异常用户",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false,
+      "account_only": true
+    },
+    {
+      "keywords": [
+        "VendorD",
+        "d16"
+      ],
+      "vendor_group": "Demo_Vendor_16_Group",
+      "strip_top_lines": 0,
+      "add_suffix_if_no_question": false
+    }
+  ],
+  "coworker_usernames": [
+    "demo_staff_01",
+    "demo_staff_07",
+    "demo_staff_09",
+    "demo_staff_03",
+    "demo_staff_08",
+    "demo_staff_10",
+    "demo_staff_05",
+    "demo_staff_11",
+    "demo_staff_12",
+    "demo_staff_04",
+    "demo_staff_02",
+    "demo_staff_06"
+  ]
+}

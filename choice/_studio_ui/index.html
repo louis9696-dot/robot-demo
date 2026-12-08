@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#0f172a;color:#f8fafc}
+.top{display:flex;flex-wrap:wrap;gap:10px;padding:10px;background:#1e293b}
+.card{background:#0f172a;border:1px solid #334155;border-radius:8px;padding:10px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}
+button{background:#2563eb;color:#fff;border:0;border-radius:6px;padding:6px 10px;cursor:pointer;font-size:12px}
+button.d{background:#dc2626}
+button.s{background:#475569}
+input,select{background:#1e293b;color:#f8fafc;border:1px solid #475569;border-radius:6px;padding:5px 8px;font-size:12px}
+.stop{color:#f87171;font-weight:bold}
+.run{color:#4ade80;font-weight:bold}
+.main{display:grid;grid-template-columns:3fr 2fr;gap:10px;padding:10px;height:calc(100vh - 135px);box-sizing:border-box}
+.pane{display:flex;flex-direction:column;background:#1e293b;border:1px solid #334155;border-radius:8px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:8px;background:#0f172a;gap:8px}
+textarea,#logBox{flex:1;width:100%;box-sizing:border-box;background:#090d16;color:#e2e8f0;border:0;padding:10px;font-family:Menlo,monospace;font-size:12px;margin:0;overflow:auto;white-space:pre-wrap;resize:none}
+#logBox,#logBox *{user-select:text!important;-webkit-user-select:text!important;cursor:text!important;} #logBox::selection,#logBox *::selection{background:#2563eb!important;color:#fff!important;}
+/* LOG_MOUSE_SEL_CSS_V3 */
+#logBox { position: relative; z-index: 30; user-select: text !important; -webkit-user-select: text !important; cursor: text !important; }
+#logBox *, #logBox mark { user-select: text !important; -webkit-user-select: text !important; cursor: text !important; }
+#logBox::selection, #logBox *::selection, #logBox mark::selection { background: #3b82f6 !important; color: #ffffff !important; }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="card">
+    <div><span id="lblBot"></span><span id="st" class="stop"></span></div>
+    <div class="row" style="margin-top:6px">
+      <button id="btnStart" onclick="runAct('start_bots')"></button>
+      <button id="btnStop" class="d" onclick="runAct('stop_bots')"></button>
+      <button id="btnRestart" class="s" onclick="runAct('restart_bots')"></button>
+    </div>
+  </div>
+  <div class="card" style="flex:1">
+    <div class="row">
+      <select id="sess" onchange="poll()"><option value="demo_session">demo_session</option><option value="demo_check_bot">demo_check_bot</option></select>
+      <input id="phone" style="width:145px"/>
+      <button id="btnSend" onclick="sendCode()"></button>
+      <span id="acct" style="font-size:12px;color:#fbbf24">...</span>
+    </div>
+    <div class="row">
+      <input id="code" style="width:95px"/>
+      <input id="pwd" type="password" style="width:130px"/>
+      <button id="btnLogin" onclick="signIn()"></button>
+      <button id="btnLogout" class="d" onclick="logoutSess()"></button>
+    </div>
+  </div>
+  <div class="card">
+    <span id="lblLang"></span>
+    <select id="lang" onchange="changeLang()"><option value="zh">中文</option><option value="en">English</option></select>
+  </div>
+</div>
+<div class="main">
+  <div class="pane">
+    <div class="bar">
+      <div>
+        <select id="f" onchange="loadF()"><option value="relay_bot.py">relay_bot.py</option><option value="demo_check_bot.py">demo_check_bot.py</option></select>
+        <button id="btnReload" class="s" onclick="loadF()"></button>
+      </div>
+      <button id="btnSave" onclick="saveF()"></button>
+    </div>
+    <div id="findBar" style="display:none;gap:6px;align-items:center;margin-bottom:6px;background:#1e293b;padding:5px 8px;border-radius:6px;border:1px solid #334155;"><input id="findInput" type="text" placeholder="Search / 搜索代码 (Enter 下一个, Esc 关闭)" style="flex:1;background:#0f172a;color:#f8fafc;border:1px solid #475569;border-radius:4px;padding:4px 8px;font-size:12px;" /><span id="findCount" style="font-size:12px;color:#94a3b8;min-width:48px;text-align:center;">0/0</span><button id="findPrevBtn" type="button" style="padding:3px 8px;font-size:12px;">↑</button><button id="findNextBtn" type="button" style="padding:3px 8px;font-size:12px;">↓</button><button id="findCloseBtn" type="button" style="padding:3px 8px;font-size:12px;">✕</button></div>
+<!-- FIND_MIRROR_V6 --><div id="findEditorWrap" style="position:relative;flex:1;min-height:0;display:flex;flex-direction:column;"><div id="findMirror" aria-hidden="true" style="display:none;position:absolute;left:0;right:0;top:0;bottom:0;overflow:hidden;pointer-events:none;white-space:pre-wrap;word-wrap:break-word;color:transparent;z-index:1;"></div><textarea style="position:relative;z-index:2;background:transparent;" id="ed" spellcheck="false"></textarea></div>
+  </div>
+  <div class="pane">
+    <div class="bar">
+      <span id="lblLogs"></span>
+      <button id="btnClear" class="s" onclick="clr()"></button>
+    </div>
+    <pre id="logBox"></pre>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
